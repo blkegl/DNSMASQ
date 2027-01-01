@@ -40,11 +40,23 @@ https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardTracking.txt
 # Adguard Mail Trackers
 https://raw.githubusercontent.com/AdguardTeam/cname-trackers/master/data/combined_disguised_mail_trackers_justdomains.txt
 
+# Blocklist Project Abuse
+# https://blocklistproject.github.io/Lists/dnsmasq-version/abuse-dnsmasq.txt
+
+# Blocklist Project Ads 
+# https://blocklistproject.github.io/Lists/dnsmasq-version/ads-dnsmasq.txt
+
 # Blocklist Project Crypto
 https://blocklistproject.github.io/Lists/dnsmasq-version/crypto-dnsmasq.txt
 
 # Blocklist Project Fraud
-https://blocklistproject.github.io/Lists/dnsmasq-version/fraud-dnsmasq.tx
+https://blocklistproject.github.io/Lists/dnsmasq-version/fraud-dnsmasq.txt
+
+# Blocklist Project Gambling
+# https://blocklistproject.github.io/Lists/dnsmasq-version/gambling-dnsmasq.txt
+
+# Blocklist Project Malware
+# https://blocklistproject.github.io/Lists/dnsmasq-version/malware-dnsmasq.txt
 
 # Blocklist Project Phishing
 https://blocklistproject.github.io/Lists/dnsmasq-version/phishing-dnsmasq.txt
@@ -58,11 +70,11 @@ https://blocklistproject.github.io/Lists/dnsmasq-version/redirect-dnsmasq.txt
 # Blocklist Project Scam
 https://blocklistproject.github.io/Lists/dnsmasq-version/scam-dnsmasq.txt
 
-# Blocklist Project Tracking
-https://blocklistproject.github.io/Lists/dnsmasq-version/tracking-dnsmasq.txt
-
 # Blocklist Project TikTok
 https://blocklistproject.github.io/Lists/dnsmasq-version/tiktok-dnsmasq.txt
+
+# Blocklist Project Tracking
+https://blocklistproject.github.io/Lists/dnsmasq-version/tracking-dnsmasq.txt
 
 # Blocklist Project Smart TV
 https://blocklistproject.github.io/Lists/dnsmasq-version/smart-tv-dnsmasq.txt
@@ -86,7 +98,7 @@ https://raw.githubusercontent.com/kowith337/PersonalFilterListCollection/master/
 https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareDomains.txt
 
 # No Tracking
-https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-blocklist.txt
+https://gitlab.com/quidsup/notrack-blocklists/raw/master/trackers.list
 
 # Windows Telemetry
 https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/Win10Telemetry
