@@ -2,8 +2,7 @@
 https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/ultimate.txt
 
 # Threat Intelligence
-# https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/tif.medium.txt
-https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/tif.txt
+https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/tif.medium.txt
 
 # URL Shorteners
 https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/urlshortener.txt
@@ -54,7 +53,7 @@ https://blocklistproject.github.io/Lists/dnsmasq-version/crypto-dnsmasq.txt
 https://blocklistproject.github.io/Lists/dnsmasq-version/fraud-dnsmasq.txt
 
 # Blocklist Project Gambling
-# https://blocklistproject.github.io/Lists/dnsmasq-version/gambling-dnsmasq.txt
+https://blocklistproject.github.io/Lists/dnsmasq-version/gambling-dnsmasq.txt
 
 # Blocklist Project Phishing
 https://blocklistproject.github.io/Lists/dnsmasq-version/phishing-dnsmasq.txt
